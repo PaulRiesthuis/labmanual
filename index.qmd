@@ -1,0 +1,32 @@
+# Introduction
+
+## Welcome
+
+We are so glad that you are joining **The Triad Lab**, led by Dr. Paul Riesthuis at the Erasmus School of Social and Behavioural Sciences (ESSB), Erasmus University Rotterdam—in whatever capacity that is: undergraduate, research assistant, graduate student, postdoc, visiting scholar, or collaborator. Academia can be a confusing place, and no two labs are the same. We wrote this manual to introduce the lab, make your transition into the team as smooth as possible, and share practical guidelines alongside what we are working toward, how the lab runs day to day, and the culture you will be helping shape.
+
+## What We Research
+
+At the lab, we conduct research across three main areas:
+
+1.  **Memory**
+    - Specifically, we examine what internal factors (e.g., lying) or external factors (e.g., suggestive questioning) undermine—or improve—eyewitness memory in terms of forgetting (errors of omission) and false memories (errors of commission).
+2.  **Methods and Statistics**
+    - In this research line, we focus on how to improve the practical and statistical inferences of psychological research. Specifically, we examine how to set the smallest effect size of interest and how to incorporate it into statistical analyses, alongside work in latent variable modeling. Taken together, this research aims to strengthen the practical recommendations derived from psychological science—for example, in the courtroom.
+3.  **Mind**
+    - Finally, we study how people perceive truth, focusing specifically on the illusory truth effect and misinformation perception.
+
+## What We Hope You Get Out of Being Here
+
+We hope that during your time with us, you will learn a lot about memory, quantitative methods, and the mind—as well as how to do careful, transparent science more broadly. Our goal is for everyone who passes through the lab to leave with more than they started with, whether that is new technical or analytical skills, a fresh perspective on a research question, or a network of colleagues and friends. Just like us, a lab grows and shifts over time, and every person leaves a mark on it. We hope you make it your goal to put your own positive stamp on the lab and contribute in ways that matter to you, and we are looking forward to seeing what your time here brings.
+
+## Why Read This in Full
+
+A lot of time went into putting this document together: thinking about what kind of lab we want to be, what we want to be known for, and how to make this place work well for everyone on the team. Because we take the principles and ideas here seriously, we ask that all new lab members read the manual from start to finish.
+
+## Inspiration & Acknowledgments
+
+This manual was inspired by the [BABlab lab manual](https://bablab.github.io/lab_manual/), [Aly Lab](https://github.com/alylab/labmanual/blob/master/aly-lab-manual.pdf), [thememolab](https://github.com/memobc/memolab-manual), and [peellelab](https://github.com/jpeelle/peellelab_manual/blob/master/peellelab_manual.pdf)
+
+## License
+
+This lab manual is licensed under a [Creative Commons Attribution–NonCommercial 4.0 International License](https://creativecommons.org/licenses/by-nc/4.0/). If you want to build a manual for your own lab—or for anything else—please feel free to take ideas and inspiration from this one (and cite us), as well as from the manuals we drew from when putting it together (and cite them too).

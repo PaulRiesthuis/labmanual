@@ -1,0 +1,41 @@
+meta:
+  name: "The Triad Lab"
+  link: "https://paulriesthuis.github.io/triad-lab/"
+
+logo:
+  medium: images/logo.jpg
+
+color:
+  palette:
+    navy: "#1b365d"
+    teal: "#0f766e"
+    teal-light: "#2dd4bf"
+    bg-light: "#ffffff"
+    ink-light: "#1f2937"
+    bg-dark: "#111827"
+    ink-dark: "#f3f4f6"
+  foreground:
+    light: ink-light
+    dark: ink-dark
+  background:
+    light: bg-light
+    dark: bg-dark
+  primary:
+    light: teal
+    dark: teal-light
+
+typography:
+  fonts:
+    - family: Inter
+      source: google
+    - family: JetBrains Mono
+      source: google
+  base:
+    family: Inter
+    size: 1.05rem
+    line-height: 1.6
+  headings:
+    family: Inter
+    weight: 600
+  monospace:
+    family: JetBrains Mono

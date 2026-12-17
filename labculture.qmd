@@ -1,0 +1,58 @@
+# Lab Culture 
+
+## About Me
+
+Let me start by introducing myself. My name is Paul Riesthuis, and I am currently an assistant professor at Erasmus University Rotterdam (EUR). Before joining EUR, I did my bachelor's at Grand View University (USA), my master's at Pompeu Fabra University (Spain), and a double PhD at KU Leuven (Belgium) and Maastricht University (the Netherlands). I also spent a year working as a researcher at the Catholic University of Uruguay. As you can see, my academic path has been all over the place. Working across so many different places showed me firsthand that every lab has its own way of doing things—and made me want to make how we work together clear and straightforward through this manual.
+
+## Lab Culture
+
+Before we go into how we work as a lab and what is expected, I first want to share some general thoughts. Conducting research can be challenging and will at times be frustrating. When that happens, it helps to come together as a lab to discuss each other's progress and support one another through rough patches. At the same time, science is a lot of fun and deeply rewarding—especially when we work together and when you are working on projects you actually find interesting. That is one reason I highly value academic freedom.
+
+Living and working abroad also showed me that everyone has their own way of working that suits them best. I encourage everyone to work in the style that works for them and to pursue questions they care about. Of course, I will give feedback and step in when needed to strengthen the work, which also means I expect everyone to take ownership of their projects and decide how they want to run them. Within that freedom, there are a few core principles that anchor how we operate.
+
+Last, although I am the principal investigator, I think it is very important to not be hierarchical. That means that you can just call me Paul and also that I invite everyone to provide feedback, ask critical questions, and participate in the research as much as possible.
+
+### Core Principles
+
+Below are the core principles of the lab, starting with the most important one:
+
+- **You come first:** Our research is important, yet in the end it is just work or a study, you and your mental health matter more. There are bigger things in life, so please take care of yourself (physically and mentally), have a life outside the lab, and if you are struggling, know that you can always reach out to me, [Paul Riesthuis](mailto:riesthuis@essb.eur.nl).
+- **Follow your curiosity:** Do work that you are proud of and genuinely find interesting as it makes the whole process far more enjoyable.
+- **Quality over speed:** Avoid rushed work. In the words of Nintendo game designer (or maybe not) Shigeru Miyamoto, *"A delayed game is eventually good, a bad game is bad forever."* The same goes for an experiment, a study, or research in general.
+- **Mistakes are normal:** In The Triad Lab, it is okay to make mistakes. If you catch one, please share it so we can fix it and move on—whether it is in writing, coding, analyzing data, or any other stage of a project. We are all human and make mistakes; what matters is that we learn from them.
+- **Respect your colleagues:** Respect everyone's culture, religion, beliefs, sexual orientation, and personality quirks. Science is for everyone.
+- **Support each other:** We are a team. Science is about collaboration, not competition—which also means being willing to ask critical questions and give each other honest feedback so we all learn.
+- **Zero tolerance for academic misconduct:** Plagiarizing, tampering with data, fabricating data, or selectively omitting data is never acceptable. If you ever feel under so much pressure to succeed that it clouds your judgment, reach out to me (Paul Riesthuis) so we can talk through it. Pressure is something we all face, and is never an excuse for misconduct.
+
+## Responsibilities & Expectations
+
+### Principal Investigator (Paul Riesthuis)
+
+All of the above, and I will also be expected to...
+
+- Support your scientific development and be responsive to your emotional needs
+- Give you feedback on a timely basis, including feedback on project ideas, conference posters, talks, manuscripts, figures, grants. **For Master students:**
+  - you will receive two rounds of feedback: one for the research proposal and one for the final thesis. Make sure to send me your proposal or final thesis at least **two weeks** before the deadline so that I have enough time to provide feedback to everyone. If you submit too late you will not receive feedback.
+- Be available in person and online on a regular basis, including regular meetings to discuss your research
+- Support your career development in whatever way I can (e.g., by introducing you to other researchers in the field, promoting your work at talks, writing recommendation letters for you)
+- Help you prepare for the next step of your career, whether it’s a PhD, post-doc, a faculty job, or a job outside of academia
+
+### Master students
+
+All of the above, and you will also be expected to...
+
+- Develop your master research. This includes knowing the literature like the back of your hand. Take ownership of your project and treat it like your baby.
+- Collect, analyze, and interpret data.
+  - Data needs to be analyzed in R and presented in a clean R Markdown file. You will receive information and workshops on how to do this.
+- Be present and actively participate in the weekly lab meetings by providing updates on the progress, present your research, and provide feedback on the work of your colleagues.
+
+Alongside the general expectations above, there are a few EUR/ESSB rules and practical details you need to know before and during your Master thesis or internship:
+
+- **Before you start:** You must have passed at least one core content (theoretical) course from your Master's specialization (electives and practical courses do not count) and register on Canvas before starting. If you start without registering and getting permission, you will have to stop and wait until that is sorted out.
+- **Working together vs. writing alone:** Even if multiple students collect data as part of a shared project, you must run your own statistical analyses and write your thesis completely on your own. If you are working on the same or a closely related project, do not share your thesis text or comment on each other's drafts.
+- **Research proposal & ethics:** Aim to get your research proposal uploaded on Canvas around 4 weeks after starting. You can only start collecting data once your proposal is approved and ethics approval is in place. If a proposal is judged insufficient, you have 3 weeks to revise and re-upload it.
+- **GenAI disclosure:** Following ESSB rules for 2026–27, you must declare any use of generative AI in your research proposal (ethics checklist) and include a GenAI statement right after the abstract in your thesis.
+- **Word limit, raw data & staying on track:** The maximum length is **12,500 words** (excluding appendices; you cannot put essential information in an appendix to get around the limit, and going over requires prior approval from both me and the independent reviewer). You also need to hand over your raw data and cannot make major changes from your approved proposal without approval. Remember that it is your responsibility to reach out, prepare questions for our meetings, and keep communication going.
+- **Summer & deadlines:** Always double-check exact submission, re-sit, and academic-year deadlines on Canvas and with the thesis/internship coordinators, as dates can vary or be updated. I take holidays and go to conferences in July and August, so if you want supervision during the summer, talk to me about it ahead of time—and keep in mind that missing the end-of-academic-year deadline for your final grade in Osiris generally means having to re-enroll and pay tuition for the next academic year.
+- **Grading & re-sits:** A passing grade is at least **5.5** on a 1–10 scale. If your thesis gets below 5.5, you get a re-sit with 6 weeks to revise and up to two coaching Q&A moments (I do not give feedback on preliminary drafts of the re-sit). Keep in mind that the independent reviewer has little to no contact with you during the project and does not review preliminary drafts.
+

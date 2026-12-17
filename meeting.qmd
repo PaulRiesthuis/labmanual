@@ -1,0 +1,18 @@
+# Communication & Meetings
+
+## Weekly Lab Meetings
+
+We meet every week with everyone in the lab. This is a space to stay connected, check in on how things are going, share updates, and help each other troubleshoot when projects hit a snag. We will discuss together when the meeting will take place to find a time that works for everyone. The meetings will be hybrid (e.g., on Teams).
+
+- **Biweekly deep dives:** Every other week, we will do a more content-heavy session—either led by me or by one of you. This might be a methods or R/statistics topic, a paper discussion, a project walkthrough, or something else useful for the lab.
+- **Key thesis presentation milestones:** If you are working on a Master thesis (or similar project), you will present your **research proposal around 4-6 weeks** into the project and your **results about 3 weeks before the deadline**. Presenting early gives you a chance to get feedback while there is still plenty of time to adjust your plan, fix issues in your analysis, or refine your interpretation.
+- **Participation:** You don't need to have everything figured out before presenting—work-in-progress ideas, half-baked analyses, and tricky questions are very welcome. Giving constructive, respectful feedback to your lab mates is part of how we all learn.
+
+## Individual Check-Ins & Reaching Out
+
+- **One-on-one meetings:** Alongside the weekly lab meeting, we can also have one-on-one meetings if necessary. Initially, we will first try to solve issues in the group meeting as other students might benefit from the same questions. If we meet one-on-one, come prepared with questions or a rough agenda so we make the most of the time.
+- **How to contact me:** Please contact me on my [email](riesthuis@essb.eur.nl). Because I value work–life balance (and want you to have yours too), I don't expect immediate replies outside normal working hours, and I ask for the same patience in return. However, I will try to respond as quickly as possible.
+
+## Criminological and Experimental Legal psychology Lab (CELL)
+
+We work closely together with the CELL lab of Prof. dr. Henry Otgaar which also has weekly meetings in which relevant research is presented. If you want to join the email list for the CELL meetings, please contact [Diandra Yasmine Irwanda](diandrayasmine.irwanda@kuleuven.be).

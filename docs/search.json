@@ -1,0 +1,162 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Triad Lab Manual",
+    "section": "",
+    "text": "1 Introduction",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#welcome",
+    "href": "index.html#welcome",
+    "title": "Triad Lab Manual",
+    "section": "1.1 Welcome",
+    "text": "1.1 Welcome\nWe are so glad that you are joining The Triad Lab, led by Dr. Paul Riesthuis at the Erasmus School of Social and Behavioural Sciences (ESSB), Erasmus University Rotterdam—in whatever capacity that is: undergraduate, research assistant, graduate student, postdoc, visiting scholar, or collaborator. Academia can be a confusing place, and no two labs are the same. We wrote this manual to introduce the lab, make your transition into the team as smooth as possible, and share practical guidelines alongside what we are working toward, how the lab runs day to day, and the culture you will be helping shape.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#what-we-research",
+    "href": "index.html#what-we-research",
+    "title": "Triad Lab Manual",
+    "section": "1.2 What We Research",
+    "text": "1.2 What We Research\nAt the lab, we conduct research across three main areas:\n\nMemory\n\nSpecifically, we examine what internal factors (e.g., lying) or external factors (e.g., suggestive questioning) undermine—or improve—eyewitness memory in terms of forgetting (errors of omission) and false memories (errors of commission).\n\nMethods and Statistics\n\nIn this research line, we focus on how to improve the practical and statistical inferences of psychological research. Specifically, we examine how to set the smallest effect size of interest and how to incorporate it into statistical analyses, alongside work in latent variable modeling. Taken together, this research aims to strengthen the practical recommendations derived from psychological science—for example, in the courtroom.\n\nMind\n\nFinally, we study how people perceive truth, focusing specifically on the illusory truth effect and misinformation perception.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#what-we-hope-you-get-out-of-being-here",
+    "href": "index.html#what-we-hope-you-get-out-of-being-here",
+    "title": "Triad Lab Manual",
+    "section": "1.3 What We Hope You Get Out of Being Here",
+    "text": "1.3 What We Hope You Get Out of Being Here\nWe hope that during your time with us, you will learn a lot about memory, quantitative methods, and the mind—as well as how to do careful, transparent science more broadly. Our goal is for everyone who passes through the lab to leave with more than they started with, whether that is new technical or analytical skills, a fresh perspective on a research question, or a network of colleagues and friends. Just like us, a lab grows and shifts over time, and every person leaves a mark on it. We hope you make it your goal to put your own positive stamp on the lab and contribute in ways that matter to you, and we are looking forward to seeing what your time here brings.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#why-read-this-in-full",
+    "href": "index.html#why-read-this-in-full",
+    "title": "Triad Lab Manual",
+    "section": "1.4 Why Read This in Full",
+    "text": "1.4 Why Read This in Full\nA lot of time went into putting this document together: thinking about what kind of lab we want to be, what we want to be known for, and how to make this place work well for everyone on the team. Because we take the principles and ideas here seriously, we ask that all new lab members read the manual from start to finish.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#inspiration-acknowledgments",
+    "href": "index.html#inspiration-acknowledgments",
+    "title": "Triad Lab Manual",
+    "section": "1.5 Inspiration & Acknowledgments",
+    "text": "1.5 Inspiration & Acknowledgments\nThis manual was inspired by the BABlab lab manual, Aly Lab, thememolab, and peellelab",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#license",
+    "href": "index.html#license",
+    "title": "Triad Lab Manual",
+    "section": "1.6 License",
+    "text": "1.6 License\nThis lab manual is licensed under a Creative Commons Attribution–NonCommercial 4.0 International License. If you want to build a manual for your own lab—or for anything else—please feel free to take ideas and inspiration from this one (and cite us), as well as from the manuals we drew from when putting it together (and cite them too).",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Introduction</span>"
+    ]
+  },
+  {
+    "objectID": "labculture.html",
+    "href": "labculture.html",
+    "title": "2  Lab Culture",
+    "section": "",
+    "text": "2.1 About Me\nLet me start by introducing myself. My name is Paul Riesthuis, and I am currently an assistant professor at Erasmus University Rotterdam (EUR). Before joining EUR, I did my bachelor’s at Grand View University (USA), my master’s at Pompeu Fabra University (Spain), and a double PhD at KU Leuven (Belgium) and Maastricht University (the Netherlands). I also spent a year working as a researcher at the Catholic University of Uruguay. As you can see, my academic path has been all over the place. Working across so many different places showed me firsthand that every lab has its own way of doing things—and made me want to make how we work together clear and straightforward through this manual.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Lab Culture</span>"
+    ]
+  },
+  {
+    "objectID": "labculture.html#lab-culture",
+    "href": "labculture.html#lab-culture",
+    "title": "2  Lab Culture",
+    "section": "2.2 Lab Culture",
+    "text": "2.2 Lab Culture\nBefore we go into how we work as a lab and what is expected, I first want to share some general thoughts. Conducting research can be challenging and will at times be frustrating. When that happens, it helps to come together as a lab to discuss each other’s progress and support one another through rough patches. At the same time, science is a lot of fun and deeply rewarding—especially when we work together and when you are working on projects you actually find interesting. That is one reason I highly value academic freedom.\nLiving and working abroad also showed me that everyone has their own way of working that suits them best. I encourage everyone to work in the style that works for them and to pursue questions they care about. Of course, I will give feedback and step in when needed to strengthen the work, which also means I expect everyone to take ownership of their projects and decide how they want to run them. Within that freedom, there are a few core principles that anchor how we operate.\nLast, although I am the principal investigator, I think it is very important to not be hierarchical. That means that you can just call me Paul and also that I invite everyone to provide feedback, ask critical questions, and participate in the research as much as possible.\n\n2.2.1 Core Principles\nBelow are the core principles of the lab, starting with the most important one:\n\nYou come first: Our research is important, yet in the end it is just work or a study, you and your mental health matter more. There are bigger things in life, so please take care of yourself (physically and mentally), have a life outside the lab, and if you are struggling, know that you can always reach out to me, Paul Riesthuis.\nFollow your curiosity: Do work that you are proud of and genuinely find interesting as it makes the whole process far more enjoyable.\nQuality over speed: Avoid rushed work. In the words of Nintendo game designer (or maybe not) Shigeru Miyamoto, “A delayed game is eventually good, a bad game is bad forever.” The same goes for an experiment, a study, or research in general.\nMistakes are normal: In The Triad Lab, it is okay to make mistakes. If you catch one, please share it so we can fix it and move on—whether it is in writing, coding, analyzing data, or any other stage of a project. We are all human and make mistakes; what matters is that we learn from them.\nRespect your colleagues: Respect everyone’s culture, religion, beliefs, sexual orientation, and personality quirks. Science is for everyone.\nSupport each other: We are a team. Science is about collaboration, not competition—which also means being willing to ask critical questions and give each other honest feedback so we all learn.\nZero tolerance for academic misconduct: Plagiarizing, tampering with data, fabricating data, or selectively omitting data is never acceptable. If you ever feel under so much pressure to succeed that it clouds your judgment, reach out to me (Paul Riesthuis) so we can talk through it. Pressure is something we all face, and is never an excuse for misconduct.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Lab Culture</span>"
+    ]
+  },
+  {
+    "objectID": "labculture.html#responsibilities-expectations",
+    "href": "labculture.html#responsibilities-expectations",
+    "title": "2  Lab Culture",
+    "section": "2.3 Responsibilities & Expectations",
+    "text": "2.3 Responsibilities & Expectations\n\n2.3.1 Principal Investigator (Paul Riesthuis)\nAll of the above, and I will also be expected to…\n\nSupport your scientific development and be responsive to your emotional needs\nGive you feedback on a timely basis, including feedback on project ideas, conference posters, talks, manuscripts, figures, grants. For Master students:\n\nyou will receive two rounds of feedback: one for the research proposal and one for the final thesis. Make sure to send me your proposal or final thesis at least two weeks before the deadline so that I have enough time to provide feedback to everyone. If you submit too late you will not receive feedback.\n\nBe available in person and online on a regular basis, including regular meetings to discuss your research\nSupport your career development in whatever way I can (e.g., by introducing you to other researchers in the field, promoting your work at talks, writing recommendation letters for you)\nHelp you prepare for the next step of your career, whether it’s a PhD, post-doc, a faculty job, or a job outside of academia\n\n\n\n2.3.2 Master students\nAll of the above, and you will also be expected to…\n\nDevelop your master research. This includes knowing the literature like the back of your hand. Take ownership of your project and treat it like your baby.\nCollect, analyze, and interpret data.\n\nData needs to be analyzed in R and presented in a clean R Markdown file. You will receive information and workshops on how to do this.\n\nBe present and actively participate in the weekly lab meetings by providing updates on the progress, present your research, and provide feedback on the work of your colleagues.\n\nAlongside the general expectations above, there are a few EUR/ESSB rules and practical details you need to know before and during your Master thesis or internship:\n\nBefore you start: You must have passed at least one core content (theoretical) course from your Master’s specialization (electives and practical courses do not count) and register on Canvas before starting. If you start without registering and getting permission, you will have to stop and wait until that is sorted out.\nWorking together vs. writing alone: Even if multiple students collect data as part of a shared project, you must run your own statistical analyses and write your thesis completely on your own. If you are working on the same or a closely related project, do not share your thesis text or comment on each other’s drafts.\nResearch proposal & ethics: Aim to get your research proposal uploaded on Canvas around 4 weeks after starting. You can only start collecting data once your proposal is approved and ethics approval is in place. If a proposal is judged insufficient, you have 3 weeks to revise and re-upload it.\nGenAI disclosure: Following ESSB rules for 2026–27, you must declare any use of generative AI in your research proposal (ethics checklist) and include a GenAI statement right after the abstract in your thesis.\nWord limit, raw data & staying on track: The maximum length is 12,500 words (excluding appendices; you cannot put essential information in an appendix to get around the limit, and going over requires prior approval from both me and the independent reviewer). You also need to hand over your raw data and cannot make major changes from your approved proposal without approval. Remember that it is your responsibility to reach out, prepare questions for our meetings, and keep communication going.\nSummer & deadlines: Always double-check exact submission, re-sit, and academic-year deadlines on Canvas and with the thesis/internship coordinators, as dates can vary or be updated. I take holidays and go to conferences in July and August, so if you want supervision during the summer, talk to me about it ahead of time—and keep in mind that missing the end-of-academic-year deadline for your final grade in Osiris generally means having to re-enroll and pay tuition for the next academic year.\nGrading & re-sits: A passing grade is at least 5.5 on a 1–10 scale. If your thesis gets below 5.5, you get a re-sit with 6 weeks to revise and up to two coaching Q&A moments (I do not give feedback on preliminary drafts of the re-sit). Keep in mind that the independent reviewer has little to no contact with you during the project and does not review preliminary drafts.",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Lab Culture</span>"
+    ]
+  },
+  {
+    "objectID": "meeting.html",
+    "href": "meeting.html",
+    "title": "3  Communication & Meetings",
+    "section": "",
+    "text": "3.1 Weekly Lab Meetings\nWe meet every week with everyone in the lab. This is a space to stay connected, check in on how things are going, share updates, and help each other troubleshoot when projects hit a snag. We will discuss together when the meeting will take place to find a time that works for everyone. The meetings will be hybrid (e.g., on Teams).",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Communication & Meetings</span>"
+    ]
+  },
+  {
+    "objectID": "meeting.html#weekly-lab-meetings",
+    "href": "meeting.html#weekly-lab-meetings",
+    "title": "3  Communication & Meetings",
+    "section": "",
+    "text": "Biweekly deep dives: Every other week, we will do a more content-heavy session—either led by me or by one of you. This might be a methods or R/statistics topic, a paper discussion, a project walkthrough, or something else useful for the lab.\nKey thesis presentation milestones: If you are working on a Master thesis (or similar project), you will present your research proposal around 4-6 weeks into the project and your results about 3 weeks before the deadline. Presenting early gives you a chance to get feedback while there is still plenty of time to adjust your plan, fix issues in your analysis, or refine your interpretation.\nParticipation: You don’t need to have everything figured out before presenting—work-in-progress ideas, half-baked analyses, and tricky questions are very welcome. Giving constructive, respectful feedback to your lab mates is part of how we all learn.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Communication & Meetings</span>"
+    ]
+  },
+  {
+    "objectID": "meeting.html#individual-check-ins-reaching-out",
+    "href": "meeting.html#individual-check-ins-reaching-out",
+    "title": "3  Communication & Meetings",
+    "section": "3.2 Individual Check-Ins & Reaching Out",
+    "text": "3.2 Individual Check-Ins & Reaching Out\n\nOne-on-one meetings: Alongside the weekly lab meeting, we can also have one-on-one meetings if necessary. Initially, we will first try to solve issues in the group meeting as other students might benefit from the same questions. If we meet one-on-one, come prepared with questions or a rough agenda so we make the most of the time.\nHow to contact me: Please contact me on my email. Because I value work–life balance (and want you to have yours too), I don’t expect immediate replies outside normal working hours, and I ask for the same patience in return. However, I will try to respond as quickly as possible.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Communication & Meetings</span>"
+    ]
+  },
+  {
+    "objectID": "meeting.html#criminological-and-experimental-legal-psychology-lab-cell",
+    "href": "meeting.html#criminological-and-experimental-legal-psychology-lab-cell",
+    "title": "3  Communication & Meetings",
+    "section": "3.3 Criminological and Experimental Legal psychology Lab (CELL)",
+    "text": "3.3 Criminological and Experimental Legal psychology Lab (CELL)\nWe work closely together with the CELL lab of Prof. dr. Henry Otgaar which also has weekly meetings in which relevant research is presented. If you want to join the email list for the CELL meetings, please contact Diandra Yasmine Irwanda.",
+    "crumbs": [
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Communication & Meetings</span>"
+    ]
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "4  Research",
+    "section": "",
+    "text": "4.1 How We Develop a Research Idea\nNow that we have talked about general guidelines, core principles, and expectations, it is important to continue with what actual research looks like and how we conduct research in this lab.\nAt the lab, our research broadly revolves around memory, quantitative methods, and how people judge truth—often with legal and forensic contexts in mind, though the underlying questions reach wider across psychology. In practice, these topics overlap a lot: we care about how memory can be shaped or distorted (such as through lying or suggestive questioning), how people perceive truth and misinformation, and how we can use solid statistical and methodological tools to draw trustworthy conclusions.\nFor Master students, the main goal here isn’t just finishing a study—it is learning the research process from start to finish and developing your own research idea. Usually, we start with a broad area or question that fits the lab and your interests, read into the literature together, and narrow it down into a focused, doable study. You don’t need to show up with a finished idea on day one; bringing curiosity, a willingness to dig into the literature, and openness to refining your plan as we go is what matters most.\nYou can also see examples of our ongoing work, code, and publications on The Triad Lab website.\nImportant: Please do read the EUR student manual for how the thesis should be developed and structured in its complete form.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Research</span>"
+    ]
+  },
+  {
+    "objectID": "research.html#how-we-develop-a-research-idea",
+    "href": "research.html#how-we-develop-a-research-idea",
+    "title": "4  Research",
+    "section": "",
+    "text": "4.1.1 Reading\nThe first step of any research project is… reading the relevant literature. It seems obvious, yet it is a step that many people seem to take for granted. Here are some ideas on how to find relevant research:\n\nI will provide you with some articles to start with.\nYou can use these articles to find key terms (e.g., the forced fabrication effect) on EUR databases.\nYou could use Connected Papers, which gives you a graph of related papers based on a given article.\n\nKeep in mind there is a limit to the number of free uses.\n\nYou can take a key relevant article (e.g., an article I sent you or an original study) and do a forward citation search—looking it up on Google Scholar and checking which studies have cited it.\nYou can use AI to help you identify relevant literature.\n\nAlways double-check what AI suggests: read and verify the articles yourself to judge their quality and make sure they actually exist.\n\nFinally, you can check my other publications to see if other articles could be relevant for your topic on ResearchGate.\n\nHere is a list of journals where this type of work is published:\n\nJournal of Applied Research in Memory and Cognition\nMemory\nApplied Cognitive Psychology\nPsychology, Crime, & Law\nLaw & Human Behavior\nPsychology, Public, Policy, and Law\nMemory & Cognition\nLegal & Criminological Psychology\nPsychiatry, Psychology and Law\nBehavioral Sciences & the Law\nJournal of Experimental Psychology: Applied\nActa Psychologica\nCognitive Research: Principles and Implications\nPsychological Science\nPsychological Research\nWatch out for Frontiers and MDPI articles. These journals are generally considered predatory so quality of the articles should be double checked.\n\n\n\n4.1.2 Research Idea\nWhile reading the relevant research, you can already start thinking about what gaps exist in the literature and what you would like to study. From there, you should start shaping a research question (e.g., “What is the effect of forcing people to fabricate on memory?”).\nSend me this research question as soon as possible! Using this question, you can search more specifically for literature relevant to your study. Reading and developing a research idea is an iterative process, and you should keep reading throughout the entire thesis—it will also help a lot when you write your introduction and discussion.\n\n\n4.1.3 Writing the Research Proposal\nEUR has specific guidelines for what your research proposal should look like. Check Canvas to make sure you have the most up-to-date requirements and guidelines:\n\nAs of 02/12/2026, key information can be found in the Student Master Research Proposal Manual.\nFor an example research proposal, see this sample research proposal.\nSee also the introduction in the Master Thesis & Practical Internship presentation.\n\nIn our lab, your research proposal follows the format of a Registered Report (so you lay out your design, hypotheses, sample size, and analyses up front rather than treating preregistration as a separate extra step). See this introduction to Registered Reports for more details.\nAt the research proposal stage, make sure you think carefully through the following:\n\nHypotheses: What are your hypotheses, and how are they grounded in theory or previous literature?\nMethod: What method will you use? Examples of commonly used methods and resources in eyewitness/memory research include:\n\nJena Eyewitness Research Stimuli\nDeese–Roediger–McDermott (DRM) paradigm\nExtracting data from scientific literature\nMethods of studying false memory\n\nSample size: How many participants will you need, and how do you justify that number? See Sample Size Justification and Smallest Effect Size of Interest (SESOI).\nStudy design: Is it a between-subjects, within-subjects, or mixed design?\nVariables: What are your dependent and independent variables? For example:\n\nDependent variable: number of details remembered (true memory)\nIndependent variable: forced confabulation group vs. control group\n\nPlanned analyses: How will you test your hypotheses—specifically, which statistical analyses will you run to evaluate whether there is support (or not) for your hypotheses?\n\n\n\n4.1.4 Create Experiments\nWhen you have finished writing your research proposal, you can start creating the experiments or studies. You can conduct the experiments or studies online or in person. Here are a couple of tools you can use to create experiments:\n\nQualtrics\n\nFor building simple experiments, surveys, questionnaires, and so on.\n\nE-Prime\n\nFor building more complex experiments or studies.\n\n\n\n\n4.1.5 Data Collection\nOnce the experiment or study is set up, you can start collecting data. Depending on the study, you can collect data:\n\nOnline by distributing the Qualtrics link.\nIn person in the Erasmus Behavioral Lab.\n\nSome rules when collecting data:\n\nBefore starting data collection, always double-check that everything works.\n\nRun a trial round with each other to practice.\n\nWhenever possible, collect participant responses via Qualtrics.\n\nThat way data is stored on the Qualtrics server.\nThat way we can collect online informed consent.\n\nNever delete, alter, or falsify data.\n\n\n\n4.1.6 Data Analysis\nFor the data analysis, I expect everyone to work in R and R Markdown, and we will have seminars that will guide you through how to do so. I want everyone to work in R and R Markdown for several reasons:\n\nReproducibility of results is important. By reproducibility, I mean that if someone performs the same analyses on your dataset, they will find the same results.\nUsing the same R Markdown reporting flow will make it easier for everyone in the lab to understand the data analyses, which will facilitate giving feedback.\nLearning how to use R will give you firsthand experience with coding, which is a useful skill inside and outside academia that will give you additional possibilities.\nIn R you can do almost any analysis possible. If not, it gives you the flexibility to program your own analysis to be able to answer your research question.\n\nWe will have seminars on how to use R and R Markdown and also on some additional statistical background. However, I also want to provide some additional useful resources:\n\nTextbook on how to improve your statistical inferences\nMemory related analyses\nIntroduction to R (We will go through this together)\nQuantitude Podcast\nGuide to Meta-Analysis in R\nStats Lessons for many analyses\nEffect sizes\nSmallest effect size of interest determination\nSmallest effect size of interest analyses\n\n\n\n4.1.7 Discussion\nIn the discussion section, you have to make sense of your results and link them back to the literature, theory, practice, etc. This means you should not just repeat the statistical results, you need to explain what they actually mean.\nWhen writing your discussion, keep these parts in mind:\n\nInterpret the findings clearly: Explain what your results show in plain terms (including null or mixed results, and whether your findings align with your hypotheses or SESOI/practical expectations).\nConnect to theory and prior work: Discuss how your findings fit with or push back against previous studies and theoretical models.\nThink about limitations and practical/legal implications: Point out realistic limitations of your design or sample without turning it into a laundry list of excuses, and note what the findings might mean in practice (for example, in legal or investigative settings, or for future research).\n\nPlease do read the EUR student manual for how the thesis should be structured in its complete form.\n\n\n4.1.8 Wrapping Up & Handover\nAs you finish your project and wrap up your thesis, make sure everything is cleanly handed over so work is not lost or scattered after you leave the lab:\n\nHand over your files to me: Bring or send me your raw data, R files, and R scripts (along with any study materials/stimuli or final documents) so I have a complete record of your project.\nKeep things organized and documented: Make sure your R scripts and R Markdown files are clean and clear enough that someone else (or you a few months later) can follow what was done and reproduce the results. Label each file clearly so everything is easy to find—for example:\n\ndata as dataset_yourname.xlsx\nR scripts as rcode_yourname.r\nR Markdown files as rmarkdown_yourname.r (or .Rmd)\ncodebooks as codebook_yourname.docx (or .pdf), and so on.",
+    "crumbs": [
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Research</span>"
+    ]
+  }
+]

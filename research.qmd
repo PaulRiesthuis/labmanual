@@ -1,0 +1,146 @@
+# Research
+
+Now that we have talked about general guidelines, core principles, and expectations, it is important to continue with what actual research looks like and how we conduct research in this lab.
+
+At the lab, our research broadly revolves around memory, quantitative methods, and how people judge truth—often with legal and forensic contexts in mind, though the underlying questions reach wider across psychology. In practice, these topics overlap a lot: we care about how memory can be shaped or distorted (such as through lying or suggestive questioning), how people perceive truth and misinformation, and how we can use solid statistical and methodological tools to draw trustworthy conclusions.
+
+For Master students, the main goal here isn't just finishing a study—it is learning the research process from start to finish and developing your own research idea. Usually, we start with a broad area or question that fits the lab and your interests, read into the literature together, and narrow it down into a focused, doable study. You don't need to show up with a finished idea on day one; bringing curiosity, a willingness to dig into the literature, and openness to refining your plan as we go is what matters most.
+
+You can also see examples of our ongoing work, code, and publications on [The Triad Lab website](https://paulriesthuis.github.io/triad-lab/).
+
+## How We Develop a Research Idea
+
+**Important**: Please do read the [EUR student manual](files/2026-27_StudentMasterThesisManual_uploaded.pdf) for how the thesis should be developed and structured in its complete form.
+
+### Reading
+
+The first step of any research project is... reading the relevant literature. It seems obvious, yet it is a step that many people seem to take for granted. Here are some ideas on how to find relevant research:
+
+- I will provide you with some articles to start with.
+- You can use these articles to find key terms (e.g., the forced fabrication effect) on EUR databases.
+- You could use [Connected Papers](https://www.connectedpapers.com/), which gives you a graph of related papers based on a given article.
+  - Keep in mind there is a limit to the number of free uses.
+- You can take a key relevant article (e.g., an article I sent you or an original study) and do a forward citation search—looking it up on [Google Scholar](https://www.google.scholar.com) and checking which studies have cited it.
+- You can use AI to help you identify relevant literature.
+  - Always double-check what AI suggests: read and verify the articles yourself to judge their quality and make sure they actually exist.
+- Finally, you can check my other publications to see if other articles could be relevant for your topic on [ResearchGate](https://www.researchgate.net/profile/Paul-Riesthuis).
+
+Here is a list of journals where this type of work is published:
+
+- [Journal of Applied Research in Memory and Cognition](https://www.apa.org/pubs/journals/mac)
+- [Memory](https://www.tandfonline.com/journals/pmem20)
+- [Applied Cognitive Psychology](https://onlinelibrary.wiley.com/journal/10990720)
+- [Psychology, Crime, & Law](https://www.tandfonline.com/journals/gpcl20)
+- [Law & Human Behavior](https://www.apa.org/pubs/journals/lhb)
+- [Psychology, Public, Policy, and Law](https://www.apa.org/pubs/journals/law)
+- [Memory & Cognition](https://link.springer.com/journal/13421)
+- [Legal & Criminological Psychology](https://onlinelibrary.wiley.com/journal/20448333)
+- [Psychiatry, Psychology and Law](https://www.tandfonline.com/journals/tppl20)
+- [Behavioral Sciences & the Law](https://onlinelibrary.wiley.com/journal/10990798)
+- [Journal of Experimental Psychology: Applied](https://www.apa.org/pubs/journals/xap)
+- [Acta Psychologica](https://www.sciencedirect.com/journal/acta-psychologica)
+- [Cognitive Research: Principles and Implications](https://cognitiveresearchjournal.springeropen.com/)
+- [Psychological Science](https://journals.sagepub.com/home/pss)
+- [Psychological Research](https://link.springer.com/journal/426)
+
+- Watch out for Frontiers and MDPI articles. These journals are generally considered predatory so quality of the articles should be double checked.
+
+### Research Idea
+
+While reading the relevant research, you can already start thinking about what gaps exist in the literature and what you would like to study. From there, you should start shaping a research question (e.g., *"What is the effect of forcing people to fabricate on memory?"*).
+
+**Send me this research question as soon as possible!** Using this question, you can search more specifically for literature relevant to your study. Reading and developing a research idea is an iterative process, and you should keep reading throughout the entire thesis—it will also help a lot when you write your introduction and discussion.
+
+### Writing the Research Proposal
+
+EUR has specific guidelines for what your research proposal should look like. Check Canvas to make sure you have the most up-to-date requirements and guidelines:
+
+- As of 02/12/2026, key information can be found in the [Student Master Research Proposal Manual](files/2026-27_StudentMasterRPManual_uploaded.docx).
+- For an example research proposal, see [this sample research proposal](files/sample research proposal-2-1.pdf).
+- See also the introduction in the [Master Thesis & Practical Internship presentation](files/2026_General_Information_sessionThesis_Practical_Internship.pdf).
+
+In our lab, your research proposal follows the format of a Registered Report (so you lay out your design, hypotheses, sample size, and analyses up front rather than treating preregistration as a separate extra step). See [this introduction to Registered Reports](https://www.youtube.com/watch?v=yvwD_T8_mHc) for more details.
+
+At the research proposal stage, make sure you think carefully through the following:
+
+- **Hypotheses:** What are your hypotheses, and how are they grounded in theory or previous literature?
+- **Method:** What method will you use? Examples of commonly used methods and resources in eyewitness/memory research include:
+  - [Jena Eyewitness Research Stimuli](https://doi.org/10.1371/journal.pone.0295033)
+  - [Deese–Roediger–McDermott (DRM) paradigm](https://doi.org/10.1037/0278-7393.21.4.803)
+  - [Extracting data from scientific literature](https://doi.org/10.1111/lcrp.12300)
+  - [Methods of studying false memory](https://www.researchgate.net/publication/326657983_Methods_of_Studying_False_Memory)
+- **Sample size:** How many participants will you need, and how do you justify that number? See [Sample Size Justification](https://doi.org/10.1525/collabra.33267) and [Smallest Effect Size of Interest (SESOI)](https://doi.org/10.1177/25152459241240722).
+- **Study design:** Is it a between-subjects, within-subjects, or mixed design?
+- **Variables:** What are your dependent and independent variables? For example:
+  - *Dependent variable:* number of details remembered (true memory)
+  - *Independent variable:* forced confabulation group vs. control group
+- **Planned analyses:** How will you test your hypotheses—specifically, which statistical analyses will you run to evaluate whether there is support (or not) for your hypotheses?
+
+### Create Experiments
+
+When you have finished writing your research proposal, you can start creating the experiments or studies. You can conduct the experiments or studies online or in person. Here are a couple of tools you can use to create experiments:
+
+- [Qualtrics](https://www.eur.nl/qualtrics)
+  - For building simple experiments, surveys, questionnaires, and so on.
+- [E-Prime](https://www.eur.nl/en/educational-innovation/educational-tool/e-prime)
+  - For building more complex experiments or studies.
+
+### Data Collection
+
+Once the experiment or study is set up, you can start collecting data. Depending on the study, you can collect data:
+
+- Online by distributing the Qualtrics link.
+- In person in the [Erasmus Behavioral Lab](https://www.eur.nl/en/essb/research/erasmus-behavioural-lab).
+
+Some rules when collecting data:
+
+- Before starting data collection, always double-check that everything works.
+  - Run a trial round with each other to practice.
+- Whenever possible, collect participant responses via Qualtrics.
+  - That way data is stored on the Qualtrics server.
+  - That way we can collect online informed consent.
+- Never delete, alter, or falsify data.
+
+### Data Analysis
+
+For the data analysis, I expect everyone to work in R and R Markdown, and we will have seminars that will guide you through how to do so. I want everyone to work in R and R Markdown for several reasons:
+
+1. Reproducibility of results is important. By reproducibility, I mean that if someone performs the same analyses on your dataset, they will find the same results.
+2. Using the same R Markdown reporting flow will make it easier for everyone in the lab to understand the data analyses, which will facilitate giving feedback.
+3. Learning how to use R will give you firsthand experience with coding, which is a useful skill inside and outside academia that will give you additional possibilities.
+4. In R you can do almost any analysis possible. If not, it gives you the flexibility to program your own analysis to be able to answer your research question.
+
+We will have seminars on how to use R and R Markdown and also on some additional statistical background. However, I also want to provide some additional useful resources:
+
+- [Textbook on how to improve your statistical inferences](https://lakens.github.io/statistical_inferences)
+- [Memory related analyses](https://paulriesthuis.github.io/triad-lab/posts/)
+- [Introduction to R](https://paulriesthuis.github.io/R-for-Applied-Researchers) (We will go through this together)
+- [Quantitude Podcast](https://quantitudepod.org/)
+- [Guide to Meta-Analysis in R](https://doing-meta.guide/)
+- [Stats Lessons for many analyses](http://statisticsofdoom.com/)
+- [Effect sizes](https://paulriesthuis.shinyapps.io/interpreteffect/)
+- [Smallest effect size of interest determination](https://paulriesthuis.github.io/SESOI-generator/)
+- [Smallest effect size of interest analyses](https://paulriesthuis.github.io/SESOI-Decisions/)
+
+### Discussion
+
+In the discussion section, you have to make sense of your results and link them back to the literature, theory, practice, etc. This means you should not just repeat the statistical results, you need to explain what they actually mean.
+
+When writing your discussion, keep these parts in mind:
+
+- **Interpret the findings clearly:** Explain what your results show in plain terms (including null or mixed results, and whether your findings align with your hypotheses or SESOI/practical expectations).
+- **Connect to theory and prior work:** Discuss how your findings fit with or push back against previous studies and theoretical models.
+- **Think about limitations and practical/legal implications:** Point out realistic limitations of your design or sample without turning it into a laundry list of excuses, and note what the findings might mean in practice (for example, in legal or investigative settings, or for future research).
+
+Please do read the [EUR student manual](files/2026-27_StudentMasterThesisManual_uploaded.pdf) for how the thesis should be structured in its complete form.
+
+### Wrapping Up & Handover
+
+As you finish your project and wrap up your thesis, make sure everything is cleanly handed over so work is not lost or scattered after you leave the lab:
+
+- **Hand over your files to me:** Bring or send me your raw data, R files, and R scripts (along with any study materials/stimuli or final documents) so I have a complete record of your project.
+- **Keep things organized and documented:** Make sure your R scripts and R Markdown files are clean and clear enough that someone else (or you a few months later) can follow what was done and reproduce the results. Label each file clearly so everything is easy to find—for example:
+  - data as `dataset_yourname.xlsx`
+  - R scripts as `rcode_yourname.r`
+  - R Markdown files as `rmarkdown_yourname.r` (or `.Rmd`)
+  - codebooks as `codebook_yourname.docx` (or `.pdf`), and so on.

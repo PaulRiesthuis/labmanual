@@ -1,0 +1,35 @@
+project:
+  type: book
+  output-dir: docs
+
+book:
+  title: "Triad Lab Manual"
+  author: "Paul Riesthuis"
+  date: "2/12/2026"
+  search: true
+  repo-url: https://github.com/paulriesthuis/triad-lab
+  chapters:
+    - index.qmd
+    - labculture.qmd
+    - meeting.qmd
+    - research.qmd
+
+format:
+  html:
+    theme:
+      light:
+        - flatly
+        - brand
+      dark:
+        - darkly
+        - brand
+    toc: true
+    toc-depth: 3
+    code-copy: true
+    link-external-newwindow: true
+  pdf:
+    documentclass: scrreprt
+    toc: true
+    number-sections: true
+
+editor: visual
